@@ -1,0 +1,17 @@
+{
+  "model": "mistral:7b-instruct",
+  "created_at": "2026-07-02T05:12:55.24406241Z",
+  "message": {
+    "role": "assistant",
+    "content": " [\n  {\n    \"producto\": \"Bicicleta montaña Marin Hawk Hill\",\n    \"resena\": \"Me encantó la bici, robusta y manejable. El envío fue rápido y sin problemas.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Tabla de surf Seven SUP 10'6\",\n    \"resena\": \"La tabla fue un desastre, rompió la primera vez que la usé. El servicio post-venta es horrible.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Patines de skate Powell Golden Dragon\",\n    \"resena\": \"Los patines son divertidos y bien construidos, pero el precio fue muy elevado.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Zapatillas de tenis deportivo Nike Air Max\",\n    \"resena\": \"Las zapatillas son cómodas y resistentes, perfectas para el ejercicio.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Cama camping Coleman Instant\",\n    \"resena\": \"La cama es complicada de armar y no es muy cómoda, no recomendable para los viajes.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Motocicleta off-road KTM Freeride E-XC\",\n    \"resena\": \"Me encanta mi nueva motocicleta, es rápida y manejable. El precio fue muy alto pero vale la pena.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Equipo de kitesurf Cabrinha Switchblade\",\n    \"resena\": \"El kit es caro y no estoy muy contento con el rendimiento, me gustaría tener una opción más barata.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Buzo de buceo SCUBAPRO Seawing Nova\",\n    \"resena\": \"El buzo es pesado y no me gusta el diseño, pero me encanta la calidad.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Rack para bicicleta Thule T2 Pro\",\n    \"resena\": \"El rack es muy sólido y fácil de instalar, me encanta el servicio post-venta.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Tabla de paddle surf Red Paddle Co Ride\",\n    \"resena\": \"La tabla es divertida y fácil de manejar, pero el precio es muy alto.\",\n    \"etiqueta\": \"neutral\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7927751907,
+  "load_duration": 25117600,
+  "prompt_eval_count": 380,
+  "prompt_eval_duration": 98447000,
+  "eval_count": 720,
+  "eval_duration": 7645906000,
+  "_tiempo_total_s": 7.93
+}

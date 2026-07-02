@@ -1,0 +1,17 @@
+{
+  "model": "llama3.1:8b",
+  "created_at": "2026-07-02T05:12:17.10342634Z",
+  "message": {
+    "role": "assistant",
+    "content": "[\n  {\n    \"producto\": \"Aceite Oliva Arbequina\",\n    \"resena\": \"Me encanta este aceite para cocinar, es de alta calidad y tiene un sabor intenso que hace que los platos sean realmente deliciosos.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Harina Integral Panificable\",\n    \"resena\": \"No me gusta la harina que compré aquí, es muy dura y no se mezcla bien con el agua. No lo recomiendo.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Jugo de Naranja Fresco\",\n    \"resena\": \"Me parece un precio un poco alto para un jugo de naranja, pero supongo que la calidad es buena.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Pasta Integral Vegetariana\",\n    \"resena\": \"Esta pasta es perfecta para preparar platos vegetarianos, es muy sabrosa y fácil de cocinar.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Queso Feta Griego\",\n    \"resena\": \"Lo compré sin leer las características, resultó ser un queso seco y no delicioso como esperaba.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Salsa de Soja Vegetariana\",\n    \"resena\": \"Me gusta mucho esta salsa para acompañar platos vegetarianos, tiene un sabor auténtico y no es muy salada.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Arroz Blanco Intacto\",\n    \"resena\": \"La entrega fue rápida pero el arroz resultó ser defectuoso, con grumos grandes y una textura áspera.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Huevos de Campo Organicos\",\n    \"resena\": \"Son realmente frescos, me encanta cocinarlos para preparar platos deliciosos.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Café Arabica Torrefacto\",\n    \"resena\": \"No me gusta el sabor de este café, es demasiado fuerte y amargo. No lo volvería a comprar.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Leche Descremada Entera\",\n    \"resena\": \"Es una leche decente, pero no está entre mis preferidas. Precio un poco alto para la calidad.\",\n    \"etiqueta\": \"neutral\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7345505157,
+  "load_duration": 221386435,
+  "prompt_eval_count": 315,
+  "prompt_eval_duration": 87791000,
+  "eval_count": 587,
+  "eval_duration": 6890753000,
+  "_tiempo_total_s": 7.35
+}

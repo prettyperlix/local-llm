@@ -1,0 +1,17 @@
+{
+  "model": "mistral:7b-instruct",
+  "created_at": "2026-07-02T05:12:39.478112914Z",
+  "message": {
+    "role": "assistant",
+    "content": " [\n  {\n    \"producto\": \"Sarten de Teflón\",\n    \"resena\": \"Muy práctica y fácil de limpiar, solo me falta que dure más tiempo.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Lavadora LG Frontal Load\",\n    \"resena\": \"El precio fue elevado y el envío tardó mucho, ahora no sé si vale la pena.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Forno Microondas Whirlpool\",\n    \"resena\": \"Gran compra! El forno microondas me ha salvado muchas veces al no tener tiempo para cocinar.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Sobrador de Aluminio\",\n    \"resena\": \"El sobrador es más fuerte que lo que esperaba, pero es un poco complicado de usar.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Tazón para Café Espresso\",\n    \"resena\": \"El tazón es hermoso y funciona perfectamente, solo me faltaría una máquina de café.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Plancha de Horno Eléctrica\",\n    \"resena\": \"La plancha es muy ruidosa y no se calienta suficientemente, estoy muy decepcionado.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Abrealcances de Acero Inoxidable\",\n    \"resena\": \"Los abrealcances son duraderos y me encantan, el precio fue bastante bajo por su calidad.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Ollas de Hierro Fundido\",\n    \"resena\": \"Las ollas son bellas y duraderas, pero es un poco difícil limpiarlas.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Mesa de Mármol\",\n    \"resena\": \"La mesa es hermosa y está bien construida, ahora solo me falta la silla que coincida.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Bandeja de Pizza\",\n    \"resena\": \"La bandeja es muy frágil y se rompió después de usarla solo dos veces, realmente no me gusta.\",\n    \"etiqueta\": \"negativo\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7453325467,
+  "load_duration": 26525259,
+  "prompt_eval_count": 379,
+  "prompt_eval_duration": 103271000,
+  "eval_count": 677,
+  "eval_duration": 7158936000,
+  "_tiempo_total_s": 7.45
+}

@@ -1,0 +1,17 @@
+{
+  "model": "mistral:7b-instruct",
+  "created_at": "2026-07-02T05:13:02.636560213Z",
+  "message": {
+    "role": "assistant",
+    "content": " [\n  {\n    \"producto\": \"Manzanas Chilenas en Fruta Natural\",\n    \"resena\": \"Excelentes manzanas, crujientes y sabrosas! Enviado rápido y sin daños.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Cafe Lavazza Super Crema\",\n    \"resena\": \"El cafe no es como lo recordaba, la intensidad era más fuerte de lo que esperaba.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Aceite Oliva Extra Virgin Organico\",\n    \"resena\": \"El aceite tiene un gran aroma y sabor, perfecto para cocinar o para acompañar pan.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Leche Desnatada\",\n    \"resena\": \"La leche es un poco más espumosa de lo que esperaba, pero sigue siendo buena.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Yogurt Natural Sin Añaditivos\",\n    \"resena\": \"El yogur es delicioso y muy fresco, pero no tiene mucha proteína como otros.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Chocolate Barlovento 70%\",\n    \"resena\": \"El chocolate es muy rico y tiene un gran sabor a cacao, pero es bastante caro.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Salmón Fumado Organico\",\n    \"resena\": \"El salmón está descolorido y carece de sabor, no se como se llaman los que venden esto.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Vino Carmenere Reserva\",\n    \"resena\": \"El vino tiene un gran aroma y sabor, perfecto para acompañar una comida.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Arroz Integral Bio\",\n    \"resena\": \"El arroz es muy duro y toma mucho tiempo en cocer, no se como se llaman los que venden esto.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Jugo de Naranja Natural\",\n    \"resena\": \"El jugo tiene un gran sabor y es muy refrescante, perfecto para el verano.\",\n    \"etiqueta\": \"positivo\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7391395813,
+  "load_duration": 26603620,
+  "prompt_eval_count": 380,
+  "prompt_eval_duration": 98738000,
+  "eval_count": 660,
+  "eval_duration": 7103839000,
+  "_tiempo_total_s": 7.39
+}

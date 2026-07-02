@@ -1,0 +1,17 @@
+{
+  "model": "mistral:7b-instruct",
+  "created_at": "2026-07-02T05:12:32.02334976Z",
+  "message": {
+    "role": "assistant",
+    "content": " [\n  {\n    \"producto\": \"Televisión LED Samsung\",\n    \"resena\": \"La televisión es increíble, resolución de video muy detallada y el sonido es excelente.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Smartphone iPhone XR\",\n    \"resena\": \"El smartphone es funcional pero la batería no dura lo suficiente, muy desilusionado.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Auriculares Bluetooth Beats\",\n    \"resena\": \"Los auriculares son de excelente calidad y el sonido es muy potente, me gustan muchísimo.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Celular Samsung Galaxy A10\",\n    \"resena\": \"El teléfono funciona bien pero el procesador es lento, no me convence totalmente.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Laptop MacBook Air\",\n    \"resena\": \"La laptop es increíblemente rápida y el diseño es muy elegante, super contenta con mi compra.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Tablet iPad Mini\",\n    \"resena\": \"La tableta funciona bien pero no tengo mucha necesidad de ella en mi vida, me parece una compra innecesaria.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Teclado Mecánico Razer\",\n    \"resena\": \"El teclado es muy suave y preciso, me encanta escribir con él. El envío fue rápido y el precio era adecuado.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Forno Microondas Phillips\",\n    \"resena\": \"El forno microondas es muy lento y no calienta los alimentos del todo, me desilusioné bastante con él.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Portátil Dell Inspiron\",\n    \"resena\": \"El portátil funciona bien pero el tamaño es demasiado grande para llevar en viajes, me gustaría haber comprado uno más pequeño.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Cámara GoPro Hero7\",\n    \"resena\": \"La cámara es muy eficiente y me permite grabar momentos increíbles. El precio es bastante elevado pero es un artículo muy importante para mí.\",\n    \"etiqueta\": \"positivo\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 14918289974,
+  "load_duration": 7006619666,
+  "prompt_eval_count": 377,
+  "prompt_eval_duration": 220327000,
+  "eval_count": 712,
+  "eval_duration": 7686432000,
+  "_tiempo_total_s": 14.92
+}

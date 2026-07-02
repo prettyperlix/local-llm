@@ -1,0 +1,17 @@
+{
+  "system": "Eres un generador de datos sintéticos para entrenamiento de modelos de NLP. Respondes únicamente con JSON válido, sin texto adicional, sin markdown y sin explicaciones.",
+  "template": "Genera exactamente 10 reseñas sintéticas de clientes sobre productos de la categoría «{categoria}», compradas en una tienda online chilena.\n\nFormato de salida: un arreglo JSON con exactamente 10 objetos, cada uno con estos campos:\n- \"producto\": nombre breve del producto (string)\n- \"resena\": texto de la reseña en español, entre 20 y 60 palabras, escrita en primera persona (string)\n- \"etiqueta\": sentimiento de la reseña, exactamente uno de: \"positivo\", \"negativo\", \"neutral\" (string)\n\nRestricciones:\n- Idioma: español (Chile), con tono natural de cliente real.\n- Los 10 productos deben ser distintos entre sí.\n- Incluye al menos 3 reseñas con etiqueta \"positivo\", 3 con \"negativo\" y 2 con \"neutral\".\n- Las reseñas deben mencionar detalles concretos (uso, calidad, envío, precio, etc.).\n- La etiqueta debe ser coherente con el contenido de la reseña.\n- No incluyas texto fuera del arreglo JSON. No uses markdown ni comentarios.",
+  "categorias": [
+    "electrónica",
+    "hogar y cocina",
+    "ropa y calzado",
+    "deportes y aire libre",
+    "alimentos y bebidas"
+  ],
+  "opciones_generacion": {
+    "temperature": 0.8,
+    "top_p": 0.9,
+    "num_predict": 2048,
+    "seed_base": 42
+  }
+}

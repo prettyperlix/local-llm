@@ -1,0 +1,17 @@
+{
+  "model": "phi4-mini",
+  "created_at": "2026-07-02T05:13:14.598672737Z",
+  "message": {
+    "role": "assistant",
+    "content": "```json\n[\n    {\n        \"producto\": \"Lámpara LED Tropical\",\n        \"resena\": \"Me encantó la calidad y brillo; envío rápido y a buen precio.\",\n        \"etiqueta\": \"positivo\"\n    },\n    {\n        \"producto\": \"Espada de Carving Checo\",\n        \"resena\": \"Excelente rendimiento, pero el mango es un poco corto para mis necesidades.\",\n        \"etiqueta\": \"negativo\"\n    },\n    {\n        \"producto\": \"Reloj Suizo Vintage Retroista\",\n        \"resena\": \"Elegancia y precisión, como siempre del Suizo. Sin embargo, está algo caro.\",\n        \"etiqueta\": \"neutral\"\n    },\n    {\n        \"producto\": \"Mesa de Cocina Multifunción Redonda Gigante\",\n        \"resena\": \"Más espaciosa que esperaba; manejo es cómodo pero ha venido con ligeras deformaciones en el borde.\",\n        \"etiqueta\": \"negativo\"\n    },\n    {\n        \"producto\": \"Kit Herramientas Electricas Profesionales\",\n        \"resena\": \"Herramientas de primera calidad, uso sencillo. La entrega tomó más tiempo del esperado.\",\n        \"etiqueta\": \"neutral\"\n    },\n    {\n        \"producto\": \"Cama con Sistema de Respiración Controllable\",\n        \"resena\": \"Me siento increíble en esta cama; control total sobre el confort y es muy silenciosa.\",\n        \"etiqueta\": \"positivo\"\n    },\n    {\n        \"producto\": \"Juguete Perro Conectado a WiFi Playdate\",\n        \"resena\": \"Mi perrito se divierte mucho con él, pero la batería dura solo 2 horas en una carga completa.\",\n        \"etiqueta\": \"negativo\"\n    },\n    {\n        \"producto\": \"Reloj de Pulsera Digital Antiguo Retroista Suizo\",\n        \"resena\": \"Un reloj retro muy atractivo; el display es menos claro que esperaba, pero dentro del precio lo recomiendo.\",\n        \"etiqueta\": \"neutral\"\n    },\n    {\n        \"producto\": \"Cámara Fotográfica con 16 MP de Alta Resolución\",\n        \"resena\": \"Fotos impresionantes en condiciones de poca luz. No se ha recibido aún el paquete y he puesto una llamada al soporte.\",\n        \"etiqueta\": \"negativo\"\n    }\n]\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4149003289,
+  "load_duration": 213014160,
+  "prompt_eval_count": 266,
+  "prompt_eval_duration": 41623000,
+  "eval_count": 494,
+  "eval_duration": 3782919000,
+  "_tiempo_total_s": 4.15
+}

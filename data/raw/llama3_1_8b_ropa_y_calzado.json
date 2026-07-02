@@ -1,0 +1,17 @@
+{
+  "model": "llama3.1:8b",
+  "created_at": "2026-07-02T05:12:01.323542113Z",
+  "message": {
+    "role": "assistant",
+    "content": "[\n  {\n    \"producto\": \"Camiseta blanca\",\n    \"resena\": \"Me encanta mi nueva camiseta blanca que compré en esta tienda online. Es super cómoda y el material es de buena calidad.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Zapatillas negras\",\n    \"resena\": \"Estoy muy descontento con la compra de mis zapatillas negras, la suela ya se está desgastando después de usarlas solo dos veces.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Jumpsuit azul\",\n    \"resena\": \"Me gustó el diseño del jumpsuit azul que compré en esta tienda online. El material es suave y cómodo para llevar.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Chaquetón verde\",\n    \"resena\": \"No estoy satisfecho con la calidad de mi chaquetón verde, el cierre se rompió después de un mes de uso.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Sudaderas grises\",\n    \"resena\": \"Me encantaron las sudaderas grises que compré en esta tienda online. Son perfectas para los días fríos y están bien hechas.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Mocasines beige\",\n    \"resena\": \"La compra de mis mocasines beige fue un error, son muy incómodos de llevar y no vale la pena el precio.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Blazer negro\",\n    \"resena\": \"Me gusta mi blazer negro, es elegante y bien hecho. Lo recomiendo a los que buscan un abrigo de calidad.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Shorts de playa rojos\",\n    \"resena\": \"No me gustó la compra de mis shorts de playa rojos, el material es muy delgado y no duran mucho.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Campera azul marino\",\n    \"resena\": \"La campera azul marino que compré en esta tienda online es perfecta para las lluvias. Está bien hecha y el material es resistente.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Zapatillas de correr blancas\",\n    \"resena\": \"La compra de mis zapatillas de correr blancas fue una mala elección, son muy incómodas y no me gustan su diseño.\",\n    \"etiqueta\": \"negativo\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7827586036,
+  "load_duration": 221091224,
+  "prompt_eval_count": 315,
+  "prompt_eval_duration": 91416000,
+  "eval_count": 620,
+  "eval_duration": 7352901000,
+  "_tiempo_total_s": 7.83
+}

@@ -1,0 +1,17 @@
+{
+  "model": "llama3.1:8b",
+  "created_at": "2026-07-02T05:11:45.3675404Z",
+  "message": {
+    "role": "assistant",
+    "content": "[\n  {\n    \"producto\": \"Televisor 4K\",\n    \"resena\": \"Me encantó mi nuevo televisor, está genial, la imagen es super clara y el precio fue razonable para lo que recibí.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Laptop Gamer\",\n    \"resena\": \"No estuve satisfecho con esta laptop, el procesador no era tan rápido como esperaba y la batería se descargó rápidamente.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Altavoces Bluetooth\",\n    \"resena\": \"Compré estos altavoces para mis fiestas y han sido un éxito, la conexión con mi teléfono es fácil y el sonido es muy bueno.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Cámara de seguridad\",\n    \"resena\": \"Estoy satisfecho con esta cámara, me permite vigilar mi casa desde cualquier lugar, pero esperaba una calidad de imagen mejor.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Reproductor de DVD\",\n    \"resena\": \"Me gustó la calidad del reproductor y su precio fue razonable, pero no me gusta que no tenga puerto HDMI.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Gafas de realidad virtual\",\n    \"resena\": \"No estoy satisfecho con estas gafas, el precio era muy alto para lo que ofrecen y la calidad del contenido es baja.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Kit de reparación electrónica\",\n    \"resena\": \"Me pareció útil este kit para reparar mi equipo, pero esperaba más herramientas y tutoriales para ayuda.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Monitor curvo\",\n    \"resena\": \"Estoy muy contento con este monitor, la imagen es increíble y el precio fue justo por lo que ofrece.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Audífonos inalámbricos\",\n    \"resena\": \"Me gustaron los audífonos, pero me dio problemas de conexión con mi teléfono y el sonido no es tan bueno como esperaba.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Balancín inteligente\",\n    \"resena\": \"Me pareció interesante este balancín para hacer ejercicio en casa, pero aún no tengo tiempo de probarlo.\",\n    \"etiqueta\": \"neutral\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 12307830884,
+  "load_duration": 5175093412,
+  "prompt_eval_count": 313,
+  "prompt_eval_duration": 188526000,
+  "eval_count": 595,
+  "eval_duration": 6940656000,
+  "_tiempo_total_s": 12.32
+}

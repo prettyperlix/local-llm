@@ -1,0 +1,17 @@
+{
+  "model": "phi4-mini",
+  "created_at": "2026-07-02T05:13:22.765018799Z",
+  "message": {
+    "role": "assistant",
+    "content": "```json\n[\n    {\"producto\": \"Teléfono Garmin eTrex 32\", \"resena\": \"El GPS fue muy preciso y el diseño es cómodo para largas caminatas, aunque el precio parece elevado.\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Montaña Rush Air Dri 10 L de Neumáticos\", \"resena\": \"Calzado resistente pero pesado al andar en bicicleta. La calidad del caucho es aceptable, y los neumáticos duraron más tiempo de lo esperado.\", \"etiqueta\": \"neutral\"},\n    {\"producto\": \"Saco Patagonia Micro Puff 25 Arroyos con Ventanas\", \"resena\": \"Un saco práctico para caminatas cortas con buena ventilación. Sin embargo, el material es algo frágil y no se abrevió bien al secarse.\", \"etiqueta\": \"negativo\"},\n    {\"producto\": \"Puñalera Vostok Amphibia Chronograph\", \"resena\": \"Esta puñalera ha sido increíblemente fiable durante mis viajes. El mecanismo de cronógrafo es preciso, pero el cierre tiene un poco de rizado en la primera apertura.\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Guantes Patagonia Snow Shack 2.0\", \"resena\": \"Calzado cómodo para esquí y con buena resistencia al agua, aunque las tiras son demasiado largas lo que dificultó su ajuste perfecto sobre mis manos.\", \"etiqueta\": \"neutral\"},\n    {\"producto\": \"Kit de Montar Bicicleta Cinny Sportsman Pro 1.2\", \"resena\": \"Monté la bicicleta sin problemas con los componentes incluidos en el kit, pero las llantas son un poco pesadas y no se sienten muy equilibradas.\", \"etiqueta\": \"negativo\"},\n    {\"producto\": \"Protector de Punta de Gato Typhoon\", \"resena\": \"Una protección sólida para mi compañero peludo. El material es resistente a los sudores y al agua, lo cual ha sido una gran diferencia en comparación con otros protectores similares.\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Cable Suizo Speedball 120 m Para Surf\", \"resena\": \"El cable no se desgastó ni dañó durante varios surfes intensos. Sin embargo, el precio es bastante alto para un simple cable de repuesto del tipo usual.\", \"etiqueta\": \"negativo\"},\n    {\"producto\": \"Rueda Reciclable Planet Bike 29er\", \"resena\": \"Una bicicleta que se ha ido recuperando con el tiempo. La sensación al andar en ella mejora, pero aún es poco confiable para trayectos largos por la carretera.\", \"etiqueta\": \"neutral\"}\n]\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 4602498794,
+  "load_duration": 211939013,
+  "prompt_eval_count": 267,
+  "prompt_eval_duration": 40822000,
+  "eval_count": 573,
+  "eval_duration": 4235689000,
+  "_tiempo_total_s": 4.6
+}

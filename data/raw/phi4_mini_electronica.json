@@ -1,0 +1,17 @@
+{
+  "model": "phi4-mini",
+  "created_at": "2026-07-02T05:13:10.448318341Z",
+  "message": {
+    "role": "assistant",
+    "content": "```json\n\n[\n\n  {\n\n    \"producto\": \"Bluetooth Speaker Sony WH-1000XM4\",\n\n    \"resena\": \"La calidad del sonido es impresionante y el aislamiento contra ruido sirve para concentrarme mejor.\",\n\n    \"etiqueta\": \"positivo\"\n\n  },\n\n  {\n\n    \"producto\": \"Laptop Apple MacBook Pro 13\\\" de 2019\",\n\n    \"resena\": \"El rendimiento es excelente, pero la pantalla es pequeña para mi gusto.\",\n\n    \"etiqueta\": \"neutral\"\n\n  },\n\n  {\n\n    \"producto\": \"Smartphone Samsung Galaxy S21 Ultra\",\n\n    \"resena\": \"Fotografías impresionantes y el procesador rápido. Sin embargo, la cámara de selfie no cumple con mis expectativas.\",\n\n    \"etiqueta\": \"negativo\"\n\n  },\n\n  {\n\n    \"producto\": \"Tablet iPad Pro de 12.9\\\" de última generación\",\n\n    \"resena\": \"La resolución es asombrosa y el lápiz óptico añade versatilidad a las tareas creativas.\",\n\n    \"etiqueta\": \"positivo\"\n\n  },\n\n  {\n\n    \"producto\": \"Conjunto de cables universales USB-C\",\n\n    \"resena\": \"Funciona bien, pero no soy particularmente entusiasmado con su diseño. Un cable más robusto hubiera sido mejor.\",\n\n    \"etiqueta\": \"neutral\"\n\n  },\n\n  {\n\n    \"producto\": \"Cámara Sony Alpha a6600\",\n\n    \"resena\": \"Las fotos son excelentes y el zoom es bastante versátil, sin embargo, la calidad de video no es lo que esperaba.\",\n\n    \"etiqueta\": \"negativo\"\n\n  },\n\n  {\n\n    \"producto\": \"Conjunto de auriculares inalámbricos Beats Fit Pro\",\n\n    \"resena\": \"Son cómodos para llevar en todo momento y el sonido se mantiene claro durante su uso prolongado.\",\n\n    \"etiqueta\": \"positivo\"\n\n  },\n\n  {\n\n    \"producto\": \"Smartwatch Fitbit Versa 3\",\n\n\n\"resena\": \"Me ayuda a seguir mi actividad diaria de una manera sencilla, pero no destaca por sus funciones avanzadas o diseño elegante.\",\n\n\"etiqueta\": \"neutral\"\n\n  }\n\n]\n\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7809325225,
+  "load_duration": 4268364108,
+  "prompt_eval_count": 265,
+  "prompt_eval_duration": 144374000,
+  "eval_count": 460,
+  "eval_duration": 3388769000,
+  "_tiempo_total_s": 7.81
+}

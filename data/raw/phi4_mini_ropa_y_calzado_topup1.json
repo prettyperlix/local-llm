@@ -1,0 +1,17 @@
+{
+  "model": "phi4-mini",
+  "created_at": "2026-07-02T05:13:31.477186918Z",
+  "message": {
+    "role": "assistant",
+    "content": "```json\n[\n    {\"producto\": \"Sandalias Prada\", \"resena\": \"Me encantan las sandalias Prada, son muy cómodas y duraderas. El envío fue rápido.\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Camisa Hollister\", \"resena\": \"La calidad de la camisa es buena pero el precio supera mi presupuesto. No lo recomiendo.\", \"etiqueta\": \"negativo\"},\n    {\"producto\": \"Tenis Adidas\", \"resena\": \"Me llegaron con buenas señales, talla regular y calzado cómodo para correr.\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Blusa Zara\", \"resena\": \"Caliente el ajuste de la blusa Zara. Sin embargo, las páginas son desordenadas lo cual dificultó mi compra.\", \"etiqueta\": \"neutral\"},\n    {\"producto\": \"Zapatos Balenciaga\", \"resena\": \"Los zapatos Balenciaga son impresionantes pero lamentablemente han caído en pasta respecto al material que prometían.\", \"etiqueta\": \"negativo\"},\n    {\"producto\": \"Chaqueta Hugo Boss\", \"resena\": \"La chaqueta de Hugo Boss es muy elegante y tiene un buen corte. Sin embargo, el costo es bastante alto.\", \"etiqueta\": \"neutral\"},\n    {\"producto\": \"Blusa Gucci\", \"resena\": \"Una blusa Gucci tan hermosa en mis manos, con excelentes materiales y precio razonable para una marca tan prestigiosa.\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Botas Versace\", \"resena\": \"Las botas Versace son de excelente calidad pero el envío tardó más de lo esperado. No es lo habitual del sitio web chileno en esto.\", \"etiqueta\": \"negativo\"},\n    {\"producto\": \"Paraguas Gucci\", \"resena\": \"El paraguas Gucci es elegante y funcional, perfecto para ocasiones especiales. El precio justificado a pesar de ser una compra no muy frecuente.\"},\n    {\"producto\": \"Zapatos Giorgio Armani\", \"resena\": \"Los zapatos Giorgio Armani son elegantes pero la calidad del cuero deja mucho que desear. No encuentro el valor por dinero.\", \"etiqueta\": \"negativo\"}\n]\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3844825162,
+  "load_duration": 214062161,
+  "prompt_eval_count": 266,
+  "prompt_eval_duration": 10236000,
+  "eval_count": 465,
+  "eval_duration": 3468669000,
+  "_tiempo_total_s": 3.85
+}

@@ -1,0 +1,17 @@
+{
+  "model": "llama3.1:8b",
+  "created_at": "2026-07-02T05:11:53.49415247Z",
+  "message": {
+    "role": "assistant",
+    "content": "[\n  {\n    \"producto\": \"Cafetera Express\",\n    \"resena\": \"Me encanta mi nueva cafetera express, hace una excelente café y es muy fácil de limpiar. El precio es razonable para la calidad que ofrece.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Pava de Hierro\",\n    \"resena\": \"La pava de hierro que compré es terrible, no calienta lo suficiente y el mango se desencaja fácilmente. Lo cambiaría por otro producto.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Tostadora Automática\",\n    \"resena\": \"La tostadora automática que compré es una herramienta indispensable en mi cocina, hace el pan perfectamente tostado y su diseño es moderno y elegante.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Termómetro de Alimento\",\n    \"resena\": \"El termómetro de alimento que compré no funcionó correctamente después del primer uso. No recomiendo a otros clientes.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Horno Microondas\",\n    \"resena\": \"Me gusta el diseño compacto y fácil de usar del horno microondas, pero me parece que la calidad no es la mejor. Lo mantendré para uso ocasional.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Máquina de Café French\",\n    \"resena\": \"Mi máquina de café francés es una pasada, hace el café perfecto cada vez y su diseño es muy estético. Totalmente recomendado.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Licuadora Con Hielo\",\n    \"resena\": \"La licuadora con hielo que compré es demasiado ruidosa y no es lo suficientemente potente para hacer batidos densos. No la recomiendo.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Panera Automática\",\n    \"resena\": \"La panera automática que compré hace un excelente trabajo, cocina el pan perfectamente y su limpieza es sencilla. Valorado al precio pagado.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Máquina de Hielo\",\n    \"resena\": \"La máquina de hielo que compré no hace hielo lo suficientemente rápido y el ruido es excesivo. No estoy contento con esta compra.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Tostadora Eléctrica\",\n    \"resena\": \"La tostadora eléctrica que compré hace un buen trabajo, pero no es tan rápida como esperaba. La calidad tampoco es muy alta.\",\n    \"etiqueta\": \"neutral\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 8125154025,
+  "load_duration": 174524228,
+  "prompt_eval_count": 314,
+  "prompt_eval_duration": 80814000,
+  "eval_count": 653,
+  "eval_duration": 7716851000,
+  "_tiempo_total_s": 8.13
+}

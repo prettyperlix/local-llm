@@ -1,0 +1,17 @@
+{
+  "model": "llama3.1:8b",
+  "created_at": "2026-07-02T05:12:09.755060924Z",
+  "message": {
+    "role": "assistant",
+    "content": "[\n  {\n    \"producto\": \"Bicicleta eléctrica\",\n    \"reseña\": \"Estoy muy satisfecho con mi bicicleta eléctrica, es fácil de manejar y me ha ahorrado mucho tiempo en el tráfico. La calidad es excelente y el precio lo fue aún mejor.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Cámara para deportes\",\n    \"reseña\": \"Lo siento pero la cámara no funciona bien, las fotos están muy degradadas y el software que viene incluido es muy limitado. No valió la pena el precio.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Pantalones de senderismo\",\n    \"reseña\": \"Son pantalones muy cómodos, el material es suave y agradable al tacto. Me gustaría comprar más productos de esta marca en el futuro.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Remo de alta calidad\",\n    \"reseña\": \"Me encantó la remo, pero el envío tardó demasiado y llegó dañada. Deberían mejorar la logística para evitar pérdidas.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Cascos de esquí\",\n    \"reseña\": \"Los cascotes son muy buenos, pero el precio es un poco alto para lo que ofrece. Tal vez deberían considerar hacer una promoción o descuento.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Bicicleta de montaña\",\n    \"reseña\": \"Estoy muy decepcionado con la bicicleta, las ruedas son muy flojas y el freno no funciona bien. No recomiendo comprar a esta tienda.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Gafas de sol para deportes\",\n    \"reseña\": \"Las gafas son muy prácticas, pero deberían tener más opciones de lentes y marcos. En general estoy contento con la compra.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Kit para yoga\",\n    \"reseña\": \"El kit es muy completo, pero el precio es un poco alto para lo que ofrece. Tal vez deberían considerar hacer una promoción o descuento.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Ropa de deporte para mujer\",\n    \"reseña\": \"Me encantó la ropa, pero el tamaño no es muy preciso y la calidad podría mejorar un poco. Deberían considerar usar materiales más suaves.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Zapatillas de correr\",\n    \"reseña\": \"Me gustan las zapatillas, pero deberían tener más opciones de tamaños y colores. En general estoy satisfecho con la compra.\",\n    \"etiqueta\": \"positivo\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 8429644324,
+  "load_duration": 202826324,
+  "prompt_eval_count": 316,
+  "prompt_eval_duration": 82396000,
+  "eval_count": 672,
+  "eval_duration": 7997433000,
+  "_tiempo_total_s": 8.43
+}

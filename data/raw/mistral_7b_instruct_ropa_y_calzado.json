@@ -1,0 +1,17 @@
+{
+  "model": "mistral:7b-instruct",
+  "created_at": "2026-07-02T05:12:47.315132703Z",
+  "message": {
+    "role": "assistant",
+    "content": " [\n  {\n    \"producto\": \"Zapatos Nike Air Max\",\n    \"resena\": \"Los zapatos son muy cómodos y tienen una excelente calidad, me gustan muchísimo.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Camiseta adidas Originals\",\n    \"resena\": \"La camiseta no es tan grande como lo indican en la descripción y el precio es demasiado alto.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Pantalones Levi's\",\n    \"resena\": \"Los pantalones son de calidad excelente y su diseño es muy atractivo, no les podía resistir.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Buzo Columbia\",\n    \"resena\": \"El buzo me ha servido bien en las frías temperaturas de mi región, es bastante cálido y resistente.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Medias Adidas\",\n    \"resena\": \"Las medias son muy cómodas pero me pareció un poco cara la compra, tengo que evaluar si vale la pena.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Zapatos Converse\",\n    \"resena\": \"Los zapatos son muy estilosos y me gustan muchísimo, pero no tienen los mismos aires de calidad que otros productos de la marca.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Camiseta Under Armour\",\n    \"resena\": \"La camiseta es muy cómoda y se siente muy ligera, además el envío fue rápido y eficiente.\",\n    \"etiqueta\": \"positivo\"\n  },\n  {\n    \"producto\": \"Pantalones Jeans Gap\",\n    \"resena\": \"Los pantalones son bastante caros y no creo que sean lo suficientemente duraderos para justificar el precio.\",\n    \"etiqueta\": \"negativo\"\n  },\n  {\n    \"producto\": \"Zapatos Puma\",\n    \"resena\": \"Los zapatos son muy cómodos y me gustan muchísimo, pero no están tan a la moda como otros modelos.\",\n    \"etiqueta\": \"neutral\"\n  },\n  {\n    \"producto\": \"Blusa Patagonia\",\n    \"resena\": \"La blusa es muy agradable y se siente muy cómoda, además el precio no fue demasiado alto para la calidad que ofrece.\",\n    \"etiqueta\": \"positivo\"\n  }\n]"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 7835774820,
+  "load_duration": 24905112,
+  "prompt_eval_count": 379,
+  "prompt_eval_duration": 99287000,
+  "eval_count": 704,
+  "eval_duration": 7557847000,
+  "_tiempo_total_s": 7.84
+}

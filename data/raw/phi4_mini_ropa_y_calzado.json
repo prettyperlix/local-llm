@@ -1,0 +1,17 @@
+{
+  "model": "phi4-mini",
+  "created_at": "2026-07-02T05:13:18.161376477Z",
+  "message": {
+    "role": "assistant",
+    "content": "```json\n[\n    {\"producto\": \"Sandalias de playa de marca italiana\", \"resena\": \"Me encantaron las sandalias, son cómodas y se sienten bien en los pies. El envío fue rápido también.\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Traje para hombres del diseñador local Santiago Valera\", \"resena\": \"El traje es elegante pero el material algo grueso; además, la talla no coincía con mi medida.\", \"etiqueta\": \"negativo\"},\n    {\"producto\": \"Parapara de lona roja\", \"resena\": \"Elegancia y comodidad se fusionaron en estas perfectas sandalias. Sin embargo, un poco más caro que esperaba para el precio ofrecido.\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Botas Chelsea con zapatilla\", \"resena\": \"Las botas son una fabulosa compra: cómodas, del tamaño correcto y la calidad es impresionante.\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Zapatos de vaqueros vintage\", \"resena\": \"Estos zapatos me sorprendieron por su comodidad en el uso diario. El envío tardó más de lo esperado pero no es grave.\", \"etiqueta\": \"neutral\"},\n    {\"producto\": \"Blusa floral con mangas largas\", \"resena\": \"La calidad del tejido es excelente, sin embargo, las flores son un poco descoloridas después de lavarlas para la primera vez.\", \"etiqueta\": \"negativo\"},\n    {\"producto\": \"Zapatos deportivos Nike Air Max\", \"resena\": \"Estos zapatos me recomiendan mis amigos. Son muy cómodos y el envío llegó en tan solo 24 horas!\", \"etiqueta\": \"positivo\"},\n    {\"producto\": \"Pantalones de cargo con cordon transpaltado\", \"resnena\": \"Calientes, pero lamentablemente las líneas del tejido no son consistentes; el precio es excesivo para lo que ofrecen.\", \"etiqueta\": \"negativo\"}\n]\n```"
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 3561400786,
+  "load_duration": 206217238,
+  "prompt_eval_count": 266,
+  "prompt_eval_duration": 38567000,
+  "eval_count": 421,
+  "eval_duration": 3184975000,
+  "_tiempo_total_s": 3.56
+}
