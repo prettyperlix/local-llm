@@ -1,0 +1,18 @@
+{
+  "name": "local-llm",
+  "version": "1.0.0",
+  "description": "Tarea del ramo Deep Learning: ejecutar tres modelos de lenguaje de manera local (**LLaMA**, **Phi** y **Mistral**), generar un dataset sintético con los mismos prompts en los tres modelos, y comparar su desempeño de forma cualitativa y cuantitativa.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1"
+  }
+}
