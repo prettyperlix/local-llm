@@ -50,16 +50,22 @@ ollama pull phi4-mini
 ## 3. Ejecución
 
 ```bash
-# 1) Generar el dataset (15 llamadas: 3 modelos x 5 prompts x 10 ejemplos)
-python3 src/generate.py
+# Pipeline completo: verifica el entorno, genera el dataset y calcula métricas
+python3 main.py
 
-# 2) Calcular métricas comparativas
-python3 src/evaluate.py
+# Pasos por separado:
+python3 main.py --solo-generar   # solo generación
+python3 main.py --solo-evaluar   # solo métricas (requiere dataset generado)
 ```
+
+`main.py` primero comprueba que Ollama esté corriendo y que los tres modelos
+estén descargados (indica el comando exacto si falta algo), y luego ejecuta
+`src/generate.py` y `src/evaluate.py` en orden.
 
 ## 4. Estructura del repositorio
 
 ```
+main.py                   # Orquestador: verificación de entorno -> generación -> evaluación
 prompts/prompts.json      # Prompt system + template + categorías + hiperparámetros
 src/generate.py           # Generación vía API de Ollama, parseo y validación
 src/evaluate.py           # Métricas cuantitativas comparativas

@@ -16,7 +16,7 @@ PowerPoint está en `docs/presentacion.pptx`.
 | 9 | Resultados cuantitativos: diversidad y velocidad | 1:30 | Phi gana en distinct-1/2 y TTR, y es 1.5× más rápido (133 tok/s). Cero duplicados en todos. |
 | 10 | Análisis cualitativo | 3:00 | Un ejemplo bueno y uno malo por modelo (de analisis.md): LLaMA natural y consistente; Mistral inventa palabras ("Abrealcances", "Forno") y etiqueta mal neutrales; Phi incoherente (cámara en hogar y cocina, WH-1000XM4 como "speaker", elogio etiquetado negativo). |
 | 11 | Conclusiones | 2:00 | 1) LLaMA mejor equilibrio global. 2) Mistral mejor obediencia de esquema. 3) Phi confirma trade-off tamaño/calidad. 4) Las restricciones duras se garantizan con código, no con prompts. 5) El español chileno no sale por instrucción. |
-| 12 | Demo (opcional si queda tiempo) | 1:30 | `python3 src/generate.py` en vivo o grabado: una llamada a un modelo y el JSONL resultante. |
+| 12 | Demo (opcional si queda tiempo) | 1:30 | `python3 main.py` en vivo o grabado: verificación de entorno, una llamada a un modelo y el JSONL resultante. |
 
 **Total: ~20 min.** Si van justos, recorten la demo y la diapositiva 9.
 

@@ -355,6 +355,7 @@ function card(slide, x, y, w, h, fill = TINT) {
   s.background = { color: WHITE };
   titleBar(s, "Material y reproducibilidad", "Repositorio");
   const items = [
+    ["main.py", "orquestador: verificación → generación → evaluación"],
     ["prompts/prompts.json", "prompts y hiperparámetros exactos"],
     ["src/generate.py · evaluate.py", "pipeline completo, solo stdlib de Python"],
     ["data/", "respuestas crudas + datasets JSONL (150 registros)"],
@@ -362,12 +363,12 @@ function card(slide, x, y, w, h, fill = TINT) {
     ["docs/", "decisiones justificadas, análisis y este guion"],
   ];
   items.forEach(([k, v], i) => {
-    const y = 1.7 + i * 0.62;
-    s.addText(k, { x: 0.5, y, w: 3.6, h: 0.5, margin: 0, fontFace: "Courier New", fontSize: 12, bold: true, color: NAVY });
-    s.addText(v, { x: 4.2, y, w: 5.3, h: 0.5, margin: 0, fontFace: BODY, fontSize: 12, color: INK });
+    const y = 1.6 + i * 0.55;
+    s.addText(k, { x: 0.5, y, w: 3.6, h: 0.45, margin: 0, fontFace: "Courier New", fontSize: 12, bold: true, color: NAVY });
+    s.addText(v, { x: 4.2, y, w: 5.3, h: 0.45, margin: 0, fontFace: BODY, fontSize: 12, color: INK });
   });
-  s.addText("Reproducir: ollama pull → python3 src/generate.py → python3 src/evaluate.py (semillas fijas: mismos resultados).", {
-    x: 0.5, y: 4.95, w: 9, h: 0.5, margin: 0, fontFace: BODY, fontSize: 12, italic: true, color: MUTED,
+  s.addText("Reproducir: ollama pull → python3 main.py (semillas fijas: mismos resultados).", {
+    x: 0.5, y: 5.0, w: 9, h: 0.4, margin: 0, fontFace: BODY, fontSize: 12, italic: true, color: MUTED,
   });
 }
 
