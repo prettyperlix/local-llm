@@ -1,13 +1,3 @@
-"""Orquestador de la tarea: verificación de entorno -> generación -> evaluación.
-
-Uso:
-    python3 main.py                 # pipeline completo
-    python3 main.py --solo-generar  # solo genera el dataset
-    python3 main.py --solo-evaluar  # solo recalcula métricas (requiere dataset)
-
-Solo usa la biblioteca estándar de Python.
-"""
-
 import argparse
 import json
 import sys
@@ -17,12 +7,11 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 
-import evaluate  # noqa: E402
-import generate  # noqa: E402
+import evaluate  
+import generate  
 
 
 def verificar_entorno() -> bool:
-    """Comprueba que Ollama responde y que los tres modelos están descargados."""
     print("== Verificando entorno ==")
     try:
         with urllib.request.urlopen("http://localhost:11434/api/tags", timeout=5) as r:
@@ -36,7 +25,6 @@ def verificar_entorno() -> bool:
     disponibles = {m["name"] for m in tags.get("models", [])}
     ok = True
     for modelo in generate.MODELOS:
-        # ollama registra "llama3.1:8b" tal cual, pero "phi4-mini" como "phi4-mini:latest"
         if modelo in disponibles or f"{modelo}:latest" in disponibles:
             print(f"  [ok] {modelo}")
         else:

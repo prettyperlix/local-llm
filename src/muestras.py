@@ -1,5 +1,3 @@
-"""Imprime una muestra aleatoria de reseñas por modelo (apoyo al análisis cualitativo)."""
-
 import json
 import random
 from pathlib import Path

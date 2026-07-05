@@ -1,22 +1,3 @@
-"""Generación de datos sintéticos con LLMs locales vía Ollama.
-
-Ejecuta los mismos prompts (definidos en prompts/prompts.json) contra los tres
-modelos y guarda:
-  - data/raw/{modelo}_{categoria}[_topupN].json : respuesta cruda + métricas de Ollama
-  - data/dataset_{modelo}.jsonl : registros parseados y validados
-  - data/dataset_final.jsonl    : unión de los tres datasets
-
-Dos pasadas:
-  1. Primera pasada (pasada=1): mismos 5 prompts y semillas para los 3 modelos.
-     SOLO esta pasada se usa para las métricas comparativas.
-  2. Top-up (pasada=2): si un modelo quedó bajo 50 ejemplos válidos, se repiten
-     las categorías deficitarias con otra semilla hasta completar 50, para que
-     el dataset final tenga la misma cantidad por modelo (lo exige la tarea).
-     La cantidad de top-ups necesarios es en sí un indicador de incumplimiento.
-
-Solo usa la biblioteca estándar de Python (no requiere pip install).
-"""
-
 import json
 import re
 import sys
@@ -32,8 +13,6 @@ ETIQUETAS_VALIDAS = {"positivo", "negativo", "neutral"}
 OBJETIVO_POR_MODELO = 50
 MAX_TOPUPS = 6
 
-# Nombres de campo alternativos que se aceptan (normalizándolos), pero que
-# cuentan como incumplimiento del formato pedido (campos_exactos = False).
 ALIAS_CAMPOS = {
     "producto": ["producto", "product"],
     "resena": ["resena", "reseña", "resenna", "review", "texto"],
@@ -46,7 +25,6 @@ DATA_DIR = ROOT / "data"
 
 
 def slug(texto: str) -> str:
-    """Convierte 'hogar y cocina' -> 'hogar_y_cocina' sin tildes."""
     s = unicodedata.normalize("NFKD", texto).encode("ascii", "ignore").decode()
     return re.sub(r"\W+", "_", s).strip("_").lower()
 
@@ -79,11 +57,6 @@ def llamar_ollama(modelo: str, system: str, user: str, opciones: dict, seed: int
 
 
 def extraer_json(texto: str):
-    """Extrae el primer arreglo JSON del texto, tolerando texto extra o markdown.
-
-    Devuelve (lista, parse_limpio) donde parse_limpio indica si la respuesta
-    completa era JSON válido sin necesidad de limpieza.
-    """
     try:
         datos = json.loads(texto)
         if isinstance(datos, list):
@@ -102,10 +75,6 @@ def extraer_json(texto: str):
 
 
 def normalizar_registro(reg):
-    """Mapea claves alternativas a las canónicas.
-
-    Devuelve (registro_normalizado | None, campos_exactos, motivo_rechazo).
-    """
     if not isinstance(reg, dict):
         return None, False, "no es objeto"
     normalizado, campos_exactos = {}, True
@@ -128,7 +97,6 @@ def normalizar_registro(reg):
 
 
 def generar_lote(modelo, categoria, seed, config, pasada, sufijo=""):
-    """Hace una llamada y devuelve la lista de registros válidos normalizados."""
     opciones = config["opciones_generacion"]
     user = config["template"].format(categoria=categoria)
     respuesta = llamar_ollama(modelo, config["system"], user, opciones, seed)
@@ -177,7 +145,6 @@ def main():
             lote, _ = generar_lote(modelo, categoria, seed_base + i, config, pasada=1)
             registros.extend(lote)
 
-        # Top-up: completar hasta 50 repitiendo las categorías con déficit
         topup = 0
         while len(registros) < OBJETIVO_POR_MODELO and topup < MAX_TOPUPS:
             topup += 1
